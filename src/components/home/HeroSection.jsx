@@ -90,7 +90,7 @@ export default function HeroSection({ onOpenAppointmentModal }) {
             <span className="text-zinc-500 hidden sm:inline shrink-0">•</span>
             <span className="text-zinc-200 hidden sm:inline-flex items-center gap-1.5 font-medium shrink-0">
               <Star className="w-3.5 h-3.5 fill-gold-400 text-gold-400 shrink-0" />
-              <span>4.9★ (380+ Verified Reviews)</span>
+              <span>{SITE_DATA.brand.rating}★ ({SITE_DATA.brand.reviewCountDisplay} Verified Reviews)</span>
             </span>
           </motion.div>
 
@@ -173,8 +173,8 @@ export default function HeroSection({ onOpenAppointmentModal }) {
               <Star className="w-5 h-5 fill-gold-400" />
             </div>
             <div>
-              <p className="text-white text-xs font-bold">4.9★ Google</p>
-              <p className="text-[11px] text-zinc-300">380+ Authentic reviews</p>
+              <p className="text-white text-xs font-bold">{SITE_DATA.brand.rating}★ Google</p>
+              <p className="text-[11px] text-zinc-300">{SITE_DATA.brand.reviewCountDisplay} Verified reviews</p>
             </div>
           </div>
 
